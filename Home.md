@@ -1,106 +1,134 @@
 Welcome to the WEB3.0 wiki!
 ==========================
 
+# WEB3.0
+   
 
-WEB3.0
-WEB3.0(WEB) IS an interactive , advanced Technology used for constructing OS , compilers and
+WEB3.0(WEB)  IS an interactive    ,  advanced   Programming Languages  used   for  constructing   OS  , compilers and
 
-used in cloud computing. And WEB3.0(WEB) is the World NO:2 technology , it should
+used   in  cloud  computing. And  WEB3.0(WEB)  is  the  World  NO:2  technology after  JDollar  P.L, it should
 
-be a common technology for all for business side.
+be  a  common  P.L for all  for  business side.
 
-It is invented by wilmix jemin j at CDollar and JAS Technology.
 
-It uses Remote cloud sever to compile the WEB3.0 Programs.
 
-All WEB Programs are converted to class file ie, Bytecode and form data files to bytecode which can be not understood by hackers.
+It  is   invented   by    wilmix  jemin  j    at       JAS.
 
-WEB3.0 uses JXML Which reduces the need of more HTML coding.
 
-JXML behaves like XML but it is dynamic XML to display UI in webpage
 
-like Text field to carry data through Text Field. We can design like HTML with a single code
+It   uses   Remote   cloud  sever   to  compile    the   WEB3.0   Programs.
 
-and WEB3.0 and JXML will act as userfriendly. WEB3.0 can easily connected to WDBAJ$
+All   WEB Programs  are   converted   to  class file  ie,  Bytecode  and   form  data  files   to  bytecode  which   can  be   not  understood  by hackers.
 
-than any DATABASE. WEB3.0 can stand without any Technology support.
+WEB3.0   uses  JXML  Which  reduces  the   need  of  more  HTML  coding. 
 
-WHY WEB3.0?
+JXML   behaves   like  XML    but  it  is     dynamic   XML   to    display    UI    in  webpage
 
-We can create anything or invent anything.
+like  Text   field    to  carry  data  through  Text  Field. We  can  design  like  HTML   with  a   single  code
 
-ABOUT WEB3.0(WEB) Advantages:-
+and  WEB3.0  and  JXML   will  act   as  userfriendly.  WEB3.0  can    easily  connected  to  WDBAJ$ 
 
-  It  is    mainly    used    in  OS  DESIGN, Cloud  Computing, Enterprise,  Compilers   design,AI, mobility,etc.
-  It    is  used  to  develop    any   OS   or   compiler     with  in   2 days  or   1  day.
-  It   is  an  interactive   or  friendly  Technology.
-  JWP   is  used   as    an   webpage    in  cloud  computing.  
-  JWP    behaves    like  AJAX.
-  It  is    used   in  webdesign  and  utilities    design.
-  IT  is    also  used    for   secure    purpose    ,  so  it   is  said  to  be  secure    technology  when  used   with WDBAJ$.
-  It  is  an  User   Friendly  Technology.
-  It  is   also    used in  GUI   design   like JAVA SWING  and   JAVA APPLET.
-It also support webservice.
+than  any  DATABASE. WEB3.0   can  stand   without  any   P.L  support.
 
-It is used in Advanced Businesss.
 
-It is used in banking , Insurance ,etc.
+WHY  WEB3.0?
 
-It also used for complicated projects .
+We  can   create   anything   or   invent   anything.
 
-It optimize the user code , saves time , and cost.
 
-It has good attractive syntax.
 
-JWP server can be run easily and saves time and cost.
 
-It allows multiple submits on server page without any framework.
+ ABOUT   WEB3.0(WEB)  Advantages:-
 
-JWEE have features like CMP,BMP, ASync like JAVA J2ee concepts.
+-------------------------------------------------------------
 
-Used JAUF framework for Quick MVC design and thus saves time and cost.
+ 
 
-It also function like servlet and jsp.
+1.       It  is    mainly    used    in  OS  DESIGN, remotewebapplication, Enterprise,  Compilers   design,AI, mobility,etc.
 
-It is used in constructing Games.
+2.       It    is  used  to  develop    any   OS   or   compiler     with  in   2 days  or   1  day.
 
-It comes with JWEJ$ Editor.
+3.       It   is  an  interactive   or  friendly  P.L.
 
-WEB3.0 also used to create beautiful Forms, bills, and reports and provides good security to websites.
+4.       JWP   is  used   as    an   webpage    in  P.L.  
 
-It generates class and form data files which is not undestood by hackers..
+5.       JWP    behaves    like  AJAX.
 
-which can be carried for further use at any WEB3.0 program located any where.
+6.       It  is    used   in  webdesign  and  utilities    design.
 
-WEB3.0 uses userfriendly JXML (like WXML) Which reduces the need of more HTML coding.
-25 . It has all the Advantages which JAVA Technology poccesed.
+7.       IT  is    also  used    for   secure    purpose    ,  so  it   is  said  to  be  secure   P.L  when  used   with WDBAJ$.
 
-And we can also do simple problem like converting
+8.       It  is  an  User   Friendly P.L.
 
-PDF format to Excel format.
+9.       It  is   also    used in  GUI   design   like JAVA SWING  and   JAVA APPLET.
 
-26-150 . Include many advantages than other technology and so ...on.
+10.   It  also    support   webservice.
 
-ABOUT WEB3.0(WEB Version 1) for Software Development
+11.   It  is   used    in  Advanced    Businesss.
 
-A) JWP -> WEB3.0 Web pages. (extension .jwp) (for software development).
+12.   It  is   used  in  banking  ,  Insurance  ,etc.
 
-B) WEB3.0 -> WEB3.0 with user defined libraries(User can add libraries) (extension .j$) (for software development).
+13.   It  also  used     for    complicated    projects .
 
-Can we Uses WEB3.0 with HTML,DHTML,etc?
+14.   It optimize  the user code   ,  saves  time    ,  and  cost.
 
-yes upcouse , it is a friendly technology.
+15.   It  has  good  attractive    syntax.
 
-it is not the competitors of any technology.
+16.   JWP  server  can  be  run  easily    and  saves    time  and  cost.
 
-What are the Technologies WEB3.0 interact with?
+17.   It   allows    multiple  submits   on  server  page    without  any  framework.
 
-C/C++,DotNet(only C#),Jquery,JavaScript,HTML,Angularjs or any js.
+18.   JWEE  have   features   like  CMP,BMP, ASync  like   JAVA  J2ee  concepts.
 
-So WEB3.0 is said to be less interactive Technology.
+19.   Used  JAUF  framework   for  Quick   MVC design  and  thus  saves  time and  cost.
 
-Did WEB3.0 interact with JAVA?
+20.   It  also   function like  servlet   and  jsp.
 
-It takes JAVA but it doesn't understood java or java Framework statements.
+21.   It is  used   in  constructing   Games.
 
-It never understood java oops...
+22.   It  comes  with  JWEJ$   Editor.
+
+22.  WEB3.0   also used   to  create  beautiful  Forms, bills,  and  reports and  provides   good  security  to  websites.
+
+23.  It generates  class  and  form data files which  is  not  undestood  by  hackers..
+
+which  can   be  carried   for   further  use  at any  WEB3.0  program  located  any where.
+
+24. WEB3.0   uses  userfriendly   JXML  (like   WXML)  Which  reduces  the   need  of  more  HTML  coding. 
+
+25  .  It   has    all  the    Advantages   which   JAVA      poccesed.
+
+And    we  can  also  do   simple    problem   like  converting 
+
+PDF   format    to Excel  format.
+
+26-150 . Include   many  advantages  than  other P.L  and  so ...on.
+
+
+ABOUT  WEB3.0(WEB  Version  1)  for  Software Development
+---------------------------------------------------------
+
+A) JWP -> WEB3.0  Web pages. (extension .jwp)  (for   software  development).
+
+B) WEB3.0 -> WEB3.0  with  user  defined  libraries(User  can  add  libraries) (extension .j$)
+(for   software  development).
+
+
+
+Can we Uses   WEB3.0  with HTML,DHTML,etc?
+
+yes  upcouse , it  is  a  friendly  P.L.
+
+it  is   not  the  competitors  of  any  P.L.
+
+What   are  the  P.L  WEB3.0  interact   with?
+
+C/C++,DotNet(only  C#),Jquery,JavaScript,HTML,Angularjs  or any  js.
+
+So  WEB3.0  is  said  to  be less  interactive  P.L.
+
+Did  WEB3.0  interact  with  JAVA?
+
+It takes JAVA   but  it  doesn't  understood  java  or  java Framework  statements.
+
+It  never   understood    java  oops...
